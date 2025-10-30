@@ -1,0 +1,7 @@
+name: azure-managedcontainer-repro
+description: Azure Managed Container Service reproduction project
+runtime: go
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: go

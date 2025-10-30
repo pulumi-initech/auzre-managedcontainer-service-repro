@@ -1,0 +1,4 @@
+config:
+  azure-native:location: eastus
+environment:
+  - shared/azure-dev

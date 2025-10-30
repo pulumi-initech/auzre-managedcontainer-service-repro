@@ -1,0 +1,6 @@
+/bin/
+azure-managedcontainer-repro
+.cache/
+.config/
+go/pkg/
+go/bin/
