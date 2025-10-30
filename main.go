@@ -1,8 +1,8 @@
 package main
 
 import (
-	"github.com/pulumi/pulumi-azure-native-sdk/containerservice/v3"
-	"github.com/pulumi/pulumi-azure-native-sdk/resources/v3"
+	"github.com/pulumi/pulumi-azure-native-sdk/containerservice/v2"
+	"github.com/pulumi/pulumi-azure-native-sdk/resources/v2"
 	"github.com/pulumi/pulumi/sdk/v3/go/pulumi"
 )
 
@@ -16,8 +16,7 @@ func main() {
 			return err
 		}
 
-		// Create a Managed Cluster (AKS)
-		// Note: Using the containerservice/v2 module for the v20240102preview API version
+		// Create a Managed Cluster (AKS)w
 		_, err = containerservice.NewManagedCluster(ctx, "cluster", &containerservice.ManagedClusterArgs{
 			ResourceGroupName: resourceGroup.Name,
 			Location:          resourceGroup.Location,
