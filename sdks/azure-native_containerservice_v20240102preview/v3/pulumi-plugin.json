@@ -1,0 +1,10 @@
+{
+  "resource": true,
+  "name": "azure-native",
+  "version": "3.5.1",
+  "parameterization": {
+    "name": "azure-native_containerservice_v20240102preview",
+    "version": "3.5.1",
+    "value": "ZXlKdGIyUjFiR1VpT2lKamIyNTBZV2x1WlhKelpYSjJhV05sSWl3aWRtVnljMmx2YmlJNkluWXlNREkwTURFd01uQnlaWFpwWlhjaWZRPT0="
+  }
+}

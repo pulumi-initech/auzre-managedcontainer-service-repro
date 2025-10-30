@@ -5,3 +5,10 @@ config:
   pulumi:tags:
     value:
       pulumi:template: go
+packages:
+  azure-native_containerservice_v20240102preview:
+    source: azure-native
+    version: 3.5.1
+    parameters:
+      - containerservice
+      - v20240102preview
