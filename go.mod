@@ -95,4 +95,4 @@ require (
 	lukechampine.com/frand v1.4.2 // indirect
 )
 
-replace github.com/pulumi/pulumi-azure-native-sdk => ./sdks/azure-native_containerservice_v20240102preview
+replace github.com/pulumi/pulumi-azure-native-sdk => ./sdks/azure-native_containerservice_v20241002preview
